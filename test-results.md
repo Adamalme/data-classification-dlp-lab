@@ -7,6 +7,7 @@
 - [ ] Check what my tenant licence or trial allows. Email and file sharing DLP, and endpoint DLP, need different licences. If I cannot run a test, I write that down.
 - [ ] Use **synthetic data only**. Never real personal data, not even my own.
 - [ ] Use a test user and a mailbox I own outside the tenant as the "outside" recipient.
+- [ ] For T-11 to T-13, use a harmless test page I control, not a real AI site, and paste only synthetic strings.
 - [ ] Set a budget alert on the Azure subscription.
 - [ ] Put each policy in test or simulation mode first, scoped to the test user.
 
@@ -24,6 +25,9 @@
 | T-08 | Send an email with ten synthetic customer addresses to an outside address | Audit alert created, not blocked | DLP-05 |
 | T-09 | Send a card number inside a password-protected attachment | Record whether it is detected | DLP-01 |
 | T-10 | Handle one alert with the alert handling guide and record how long it took | A complete alert record | Guide |
+| T-11 | Paste one synthetic card number into a test page that stands in for an unapproved AI site | Blocked or warned, alert created (needs browser or endpoint DLP) | DLP-06 |
+| T-12 | Paste the same synthetic string into a test page that stands in for the approved AI tool | Allowed, no alert | DLP-06 |
+| T-13 | Triage the T-11 alert with the [AI tool leak playbook](ai-tool-leak-playbook/playbook.md) and write the closing note | A complete closing note and timings | Playbook |
 
 ## Results
 
@@ -39,6 +43,9 @@
 | T-08 | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] |
 | T-09 | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] |
 | T-10 | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] |
+| T-11 | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] |
+| T-12 | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] |
+| T-13 | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] |
 
 ## Summary of results
 

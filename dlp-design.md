@@ -4,7 +4,7 @@
 
 ## Scope
 
-Email and file sharing in a lab Microsoft 365 test tenant, with test users and synthetic data only.
+Email and file sharing in a lab Microsoft 365 test tenant, with test users and synthetic data only. One extra rule (DLP-06) covers pasting or uploading to AI tools. It needs extra licences, so it may stay on paper.
 
 ## Data types
 
@@ -25,6 +25,7 @@ Email and file sharing in a lab Microsoft 365 test tenant, with test users and s
 | DLP-03 | Files labelled Restricted | Sharing from SharePoint or OneDrive with outside people | Block external sharing | The label already says the file must not leave |
 | DLP-04 | Files labelled Confidential | Sharing with outside people | Warn and ask for a business reason, record it | Sharing may be valid, so allow it with a record |
 | DLP-05 | Ten or more customer email addresses in one message | Email to outside recipients | Audit only and notify | Likely a customer list, but the rule is new and may produce false alarms |
+| DLP-06 | Payment card numbers, national ID numbers or code containing keys, pasted or uploaded to an unapproved AI site | Browser or endpoint DLP on a managed test device | Block, show a policy tip, create an alert for the [AI tool leak playbook](ai-tool-leak-playbook/playbook.md). The approved AI tool stays allowed | Staff use AI tools every day, and pasted data leaves by a path that email rules do not see. Needs browser or endpoint DLP licensing and an onboarded device. If I cannot run it, the design stays on paper |
 
 ## Design choices
 
@@ -35,6 +36,6 @@ Email and file sharing in a lab Microsoft 365 test tenant, with test users and s
 
 ## Known gaps to check in the lab
 
-- Other leak paths: chat, personal cloud storage, browser uploads and AI tools. These need endpoint or browser DLP and are not covered here.
+- Other leak paths: chat, personal cloud storage and browser uploads. These need endpoint or browser DLP and are not covered here. AI tools are designed in DLP-06 but need the same extra licences.
 - Encrypted attachments and password-protected files may not be scanned.
 - Numbers that look like cards but are not (order numbers, phone numbers) may cause false positives.

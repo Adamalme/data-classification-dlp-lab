@@ -71,6 +71,10 @@ Follow-up:    <rule to tune, gap to fix, ticket links>
 - Do not talk about an open incident outside the incident channel.
 - If you think regulated data left the company, tell the Security lead right away. They decide about notification duties.
 
+## 7a. Alerts about AI tools
+
+For alerts about data pasted or uploaded into an AI tool, use the [AI tool leak playbook](ai-tool-leak-playbook/playbook.md). It has its own decision table, escalation triggers and worked examples.
+
 ## 8. Tuning
 
 - Each false positive is a chance to tune a rule. Record the rule name.

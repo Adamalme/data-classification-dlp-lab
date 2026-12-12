@@ -33,6 +33,8 @@ I design a data classification scheme, design DLP (data loss prevention) rules, 
 
 ## How data flows through the design
 
+![Design overview](architecture.png)
+
 ```mermaid
 flowchart TD
   A[User sends or shares data] --> B[Email, file sharing or AI tool]
@@ -121,6 +123,7 @@ A first-pass mapping to SOC 2, ISO/IEC 27001:2022 Annex A and NIST SP 800-53 Rev
 | [ai-tool-leak-playbook/metrics.md](ai-tool-leak-playbook/metrics.md) | Sample metrics worked out from the tickets |
 | [control-mapping.md](control-mapping.md) | Mapping to SOC 2, ISO 27001 and NIST 800-53 (draft) |
 | [risk-register-additions.md](risk-register-additions.md) | Two proposed risk register entries |
+| [project-plan.md](project-plan.md) | Longer plan: goals, AI governance ideas, severity levels, metrics, future ideas (draft) |
 
 ## Roadmap
 
@@ -135,7 +138,7 @@ A first-pass mapping to SOC 2, ISO/IEC 27001:2022 Annex A and NIST SP 800-53 Rev
 - [ ] Check every control mapping against the official texts
 - [ ] Revisit the risk scores with the lab results
 
-Ideas for later, not started: a small local Python simulator for the rule logic, Jira ticket creation for alerts, and Microsoft Sentinel integration. I will only add them if I can build and test them, and I will label them clearly.
+Ideas for later, not started: a small local Python simulator for the rule logic, Jira ticket creation for alerts, and Microsoft Sentinel integration. They are described in [project-plan.md](project-plan.md). I will only add them if I can build and test them, and I will label them clearly.
 
 ## Limits of this project
 
