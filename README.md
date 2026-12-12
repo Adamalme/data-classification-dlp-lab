@@ -1,5 +1,3 @@
-<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/2f818d82-0320-42e9-ba23-b78786e1092c" />
-
 
 # Data Classification and DLP Lab (Microsoft Purview, synthetic data)
 
