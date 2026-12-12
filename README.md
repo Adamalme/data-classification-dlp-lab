@@ -169,7 +169,7 @@ I used Claude (an AI assistant) to help draft the files. I am editing them into 
 
 **Adam Alme** | Founder, Gaashaan Cyber | [GitHub](https://github.com/Adamalme)
 
-Gaashaan Cyber is an early-stage cybersecurity initiative focused on ... Horn of Africa.
+Gaashaan Cyber is an early-stage cybersecurity initiative I am building.
 
 This repository is a personal learning project, not a Gaashaan Cyber service.
 
