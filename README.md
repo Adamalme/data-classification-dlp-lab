@@ -1,3 +1,6 @@
+<img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/19d759d4-5873-4eeb-8dea-6f4ee2864182" />
+
+
 # Data Classification and DLP Lab (Microsoft Purview, synthetic data)
 
 By Adam Alme | Gaashaan Cyber
