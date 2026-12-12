@@ -164,6 +164,9 @@ I used Claude (an AI assistant) to help draft the files. I am editing them into 
 
 ## About
 
-**Adam Alme** | [GitHub](https://github.com/Adamalme)
+**Adam Alme** | Founder, Gaashaan Cyber | [GitHub](https://github.com/Adamalme)
 
-Gaashaan Cyber is an early-stage cybersecurity initiative I am building. This repository is a personal learning project.
+Gaashaan Cyber is an early-stage cybersecurity initiative focused on security engineering, risk management, compliance, data protection and security automation. Its long-term vision is to protect businesses and create cybersecurity employment opportunities in Somalia and across the Horn of Africa.
+
+Protecting Data · Managing Risk · Building Trust
+
